@@ -55,9 +55,9 @@ HP pemain cuma mengirim permintaan, misalnya "lempar dadu". Hasilnya ditentukan 
 
 ## Lisensi
 
-Kode di repo ini berlisensi MIT, © 2026 DelfanZRN and Naraya Albani (`LICENSE`).
+Kode di repo ini berlisensi MIT, © 2026 DelfanZRN and Naraya Albani [MIT](LICENSE).
 
 Bagian berikut punya lisensi sendiri:
 
-- Font Fredoka, © 2016 The Fredoka Project Authors, berlisensi SIL Open Font License 1.1 (`fonts/OFL.txt`).
-- Agent skill di `.claude/skills/flutter-*` dari [flutter/skills](https://github.com/flutter/skills), © 2026 The Flutter Authors, berlisensi BSD-3-Clause (`.claude/skills/LICENSE-flutter`).
+- Font Fredoka, © 2016 The Fredoka Project Authors, berlisensi SIL Open Font License 1.1 [OFL](fonts/OFL.txt).
+- Agent skill di `.claude/skills/flutter-*` dari [flutter/skills](https://github.com/flutter/skills), © 2026 The Flutter Authors, berlisensi BSD-3-Clause [BSD](.claude/skills/LICENSE-flutter).
